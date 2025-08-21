@@ -1,0 +1,13 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  background: #cfe2ff;
+  min-height: 100vh;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}

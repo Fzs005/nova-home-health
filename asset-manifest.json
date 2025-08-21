@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/nova-home-health/static/css/main.c2f332d7.css",
+    "main.js": "/nova-home-health/static/js/main.ea8c935a.js",
+    "static/js/453.c3801049.chunk.js": "/nova-home-health/static/js/453.c3801049.chunk.js",
+    "index.html": "/nova-home-health/index.html",
+    "main.c2f332d7.css.map": "/nova-home-health/static/css/main.c2f332d7.css.map",
+    "main.ea8c935a.js.map": "/nova-home-health/static/js/main.ea8c935a.js.map",
+    "453.c3801049.chunk.js.map": "/nova-home-health/static/js/453.c3801049.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c2f332d7.css",
+    "static/js/main.ea8c935a.js"
+  ]
+}
